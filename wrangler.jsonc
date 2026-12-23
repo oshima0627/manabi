@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "manabi",
+  "compatibility_date": "2026-12-20",
+
+  // 静的アセットが本体。Worker は ASSETS へ渡すだけ。
+  "main": "worker/index.js",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+
+  // カスタムドメイン。custom_domain: true にすると DNS レコードと証明書は Cloudflare 側で自動作成される。
+  "routes": [
+    { "pattern": "manabi.nexeed-lab.com", "custom_domain": true }
+  ],
+
+  "observability": {
+    "enabled": true
+  }
+}

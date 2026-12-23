@@ -1,0 +1,165 @@
+{
+  "note": "PR・お得ハイライト枠のリンク先。ASP提携前は公式URL（official）へ遷移する。asp が null のあいだは公式URLを使い、PR表記の広告リンクとしては扱わない。ASP提携後に asp: {name, url, impressionUrl?} を入れる。",
+  "slots": {
+    "category-programming-ai": {
+      "label": "プログラミング・AI",
+      "official": "https://www.agaroot.jp/senmon_kyuufu/senmon_kyuufu_list/senmon_kyuufu_ai-personnel/",
+      "asp": null
+    },
+    "category-web-design": {
+      "label": "Webデザイン",
+      "official": "https://www.internetacademy.jp/entry/benefit.html",
+      "asp": null
+    },
+    "category-takken": {
+      "label": "宅建",
+      "official": "https://www.foresight.jp/takken/curriculum/kyufu/",
+      "asp": null
+    },
+    "category-boki": {
+      "label": "簿記",
+      "official": "https://www.u-can.co.jp/course/data/in_html/61/",
+      "asp": null
+    },
+    "category-fp": {
+      "label": "FP",
+      "official": "https://www.foresight.jp/fp/curriculum/kyufu/",
+      "asp": null
+    },
+    "category-sharoshi": {
+      "label": "社労士",
+      "official": "https://www.agaroot.jp/kyuufu/kyuufu_list/kyuufu_sharo/",
+      "asp": null
+    },
+    "category-gyoseishoshi": {
+      "label": "行政書士",
+      "official": "https://www.agaroot.jp/kyuufu/kyuufu_list/kyuufu_gyosei/",
+      "asp": null
+    },
+    "category-english": {
+      "label": "英語",
+      "official": "https://www.berlitz.com/ja-jp/benefit",
+      "asp": null
+    },
+    "category-iryo-jimu": {
+      "label": "医療事務",
+      "official": "https://haec.athuman.com/shop/g/g1265T013/",
+      "asp": null
+    },
+    "category-touroku-hanbaisha": {
+      "label": "登録販売者",
+      "official": "https://haec.athuman.com/shop/g/g1265T027/",
+      "asp": null
+    },
+    "simulator": {
+      "label": "シミュレーター",
+      "official": "https://www.kyufu.mhlw.go.jp/kensaku/",
+      "asp": null
+    },
+    "guide": {
+      "label": "給付金ガイド",
+      "official": "https://www.kyufu.mhlw.go.jp/kensaku/",
+      "asp": null
+    },
+    "course-agaroot-ai-jinzai-kobetsu": {
+      "label": "AI Academy（アガルート） AI人材コース 個別指導プラン",
+      "official": "https://aiacademy.jp/ai-personnel/",
+      "asp": null
+    },
+    "course-agaroot-genai-jissen-kobetsu": {
+      "label": "AI Academy（アガルート） 生成AI実践コース 個別指導プラン",
+      "official": "https://aiacademy.jp/generation-ai-practice/",
+      "asp": null
+    },
+    "course-samurai-cloud-24w": {
+      "label": "SAMURAI ENGINEER（侍エンジニア） クラウドエンジニア転職コース 24週間プラン（専門実践欄）",
+      "official": "https://lp.sejuku.net/career_ss/",
+      "asp": null
+    },
+    "course-foresight-takken-value1": {
+      "label": "フォーサイト 宅建士 バリューセット1",
+      "official": "https://www.foresight.jp/takken/price/value1/",
+      "asp": null
+    },
+    "course-agaroot-takken-nyumon-full": {
+      "label": "アガルート 【2027年合格目標】宅建 入門カリキュラム（フル）",
+      "official": "https://www.agaroot.jp/takken/cr01/",
+      "asp": null
+    },
+    "course-ucan-takken": {
+      "label": "ユーキャン 宅地建物取引士（宅建士）講座",
+      "official": "https://www.u-can.co.jp/course/data/in_html/67/",
+      "asp": null
+    },
+    "course-ucan-boki2": {
+      "label": "ユーキャン 簿記（2級）資格取得講座",
+      "official": "https://www.u-can.co.jp/course/data/in_html/61/",
+      "asp": null
+    },
+    "course-foresight-fp-value1": {
+      "label": "フォーサイト FP バリューセット1",
+      "official": "https://www.foresight.jp/fp/price/value1/",
+      "asp": null
+    },
+    "course-ucan-fp": {
+      "label": "ユーキャン ファイナンシャルプランナー（FP）資格取得講座",
+      "official": "https://www.u-can.co.jp/course/data/in_html/50/",
+      "asp": null
+    },
+    "course-agaroot-sharoshi-nyumon-full": {
+      "label": "アガルート 社労士 入門カリキュラム（フル）",
+      "official": "https://www.agaroot.jp/sharo/cr01-2/",
+      "asp": null
+    },
+    "course-ucan-sharoshi": {
+      "label": "ユーキャン 社会保険労務士（社労士）資格取得講座",
+      "official": "https://www.u-can.co.jp/64/",
+      "asp": null
+    },
+    "course-agaroot-gyosei-nyumon-full": {
+      "label": "アガルート 【2027年合格目標】行政書士 入門カリキュラム（フル）",
+      "official": "https://www.agaroot.jp/gyosei/cr01/",
+      "asp": null
+    },
+    "course-ucan-gyosei": {
+      "label": "ユーキャン 行政書士資格取得通信講座",
+      "official": "https://www.u-can.co.jp/course/data/in_html/73/",
+      "asp": null
+    },
+    "course-internetacademy-programmer-php": {
+      "label": "インターネット・アカデミー プログラマー入門コース＋PHP（通学／通信制）",
+      "official": "https://www.internetacademy.jp/entry/benefit.html",
+      "asp": null
+    },
+    "course-internetacademy-webdesigner-wp": {
+      "label": "インターネット・アカデミー Webデザイナー総合コース＋WordPress",
+      "official": "https://www.internetacademy.jp/entry/benefit.html",
+      "asp": null
+    },
+    "course-berlitz-business-80": {
+      "label": "ベルリッツ ビジネス英会話 マンツーマンレッスン（80レッスン）",
+      "official": "https://www.berlitz.com/ja-jp/benefit",
+      "asp": null
+    },
+    "course-human-iryo-jimu": {
+      "label": "ヒューマンアカデミー通信講座 医療事務講座（eラーニング付）",
+      "official": "https://haec.athuman.com/shop/g/g1265T013/",
+      "asp": null
+    },
+    "course-human-touroku-hanbaisha": {
+      "label": "ヒューマンアカデミー通信講座 登録販売者講座（eラーニングコース）",
+      "official": "https://haec.athuman.com/shop/g/g1265T027/",
+      "asp": null
+    },
+    "course-ucan-touroku-hanbaisha": {
+      "label": "ユーキャン 登録販売者資格取得講座",
+      "official": "https://www.u-can.co.jp/course/data/in_html/1258/",
+      "asp": null
+    },
+    "course-ucan-iryo-jimu": {
+      "label": "ユーキャン 医療事務資格取得講座",
+      "official": "https://www.u-can.co.jp/course/data/in_html/47/",
+      "asp": null
+    }
+  }
+}

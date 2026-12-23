@@ -1,0 +1,15 @@
+{
+  "note": "Amazon 書籍検索の検索語（カテゴリ別）。特定の書籍名・ASIN・価格は載せない。",
+  "queries": {
+    "programming-ai": "Python 入門 本",
+    "web-design": "Webデザイン 本",
+    "takken": "宅建 テキスト",
+    "boki": "簿記2級 テキスト",
+    "fp": "FP テキスト",
+    "sharoshi": "社労士 テキスト",
+    "gyoseishoshi": "行政書士 テキスト",
+    "english": "TOEIC 公式問題集",
+    "iryo-jimu": "医療事務 テキスト",
+    "touroku-hanbaisha": "登録販売者 テキスト"
+  }
+}

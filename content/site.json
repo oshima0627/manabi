@@ -1,0 +1,46 @@
+{
+  "name": "マナビワリ",
+  "tagline": "資格・スクールの給付金＆実質コスト比較",
+  "description": "教育訓練給付金（一般・特定一般・専門実践）の対象講座について、各社公式の税込定価と厚生労働省の制度をもとに、給付金を差し引いた実質自己負担額・受給条件・手続きスケジュールを比較できるサイトです。",
+  "lang": "ja",
+  "origin": "https://manabi.nexeed-lab.com",
+
+  "categories": [
+    { "slug": "programming-ai", "name": "プログラミング・AI", "icon": "💻", "description": "プログラミング・AI・生成AIスクールの対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "web-design", "name": "Webデザイン", "icon": "🎨", "description": "Webデザイン系スクールの対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "takken", "name": "宅建", "icon": "🏠", "description": "宅地建物取引士（宅建士）講座の対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "boki", "name": "簿記", "icon": "📒", "description": "簿記講座の対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "fp", "name": "FP", "icon": "💴", "description": "ファイナンシャルプランナー（FP）講座の対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "sharoshi", "name": "社労士", "icon": "🧾", "description": "社会保険労務士（社労士）講座の対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "gyoseishoshi", "name": "行政書士", "icon": "📑", "description": "行政書士講座の対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "english", "name": "英語", "icon": "🗣️", "description": "英語スクールの対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "iryo-jimu", "name": "医療事務", "icon": "🏥", "description": "医療事務講座の対象講座を、定価と給付後の実質負担で比較します。" },
+    { "slug": "touroku-hanbaisha", "name": "登録販売者", "icon": "💊", "description": "登録販売者講座の対象講座を、定価と給付後の実質負担で比較します。" }
+  ],
+
+  "nav": [
+    { "path": "/simulator/", "label": "実質負担シミュレーター" },
+    { "path": "/guide/", "label": "給付金ガイド" },
+    { "path": "/about/", "label": "運営者情報" },
+    { "path": "/privacy/", "label": "プライバシーポリシー" }
+  ],
+
+  "officialLinks": {
+    "mhlw": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html",
+    "hellowork": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html",
+    "procedure": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku_00014.html",
+    "search": "https://www.kyufu.mhlw.go.jp/kensaku/"
+  },
+
+  "prBanner": "当サイトは、スクール公式サイト等へのリンクを掲載しています。ASP提携後は広告リンク（PR）を含む場合があります。",
+  "amazonDisclosure": "Amazonのアソシエイトとして、マナビワリは適格販売により収入を得ています。",
+  "associateTag": "nexeedmanabi-22",
+  "affiliateEnabled": false,
+
+  "operator": { "name": "大島 直孝", "organization": "Nexeed Lab", "email": "info@nexeed-lab.com", "website": "https://nexeed-lab.com/" },
+  "defaultOgImage": "/img/og/site.png",
+  "robots": {
+    "allowAI": [],
+    "denyAI": ["Applebot-Extended", "Bytespider", "CCBot", "ClaudeBot", "Claude-User", "Google-Extended", "GPTBot", "meta-externalagent", "PetalBot", "Timpibot"]
+  }
+}
