@@ -1,5 +1,5 @@
 {
-  "note": "PR・お得ハイライト枠のリンク先。ASP提携前は公式URL（official）へ遷移する。asp が null のあいだは公式URLを使い、PR表記の広告リンクとしては扱わない。ASP提携後に asp: {name, url, impressionUrl?} を入れる。",
+  "note": "PR・お得ハイライト枠のリンク先。ASP提携前は公式URL（official）へ遷移する。asp が null のあいだは公式URLを使い、PR表記の広告リンクとしては扱わない。ASP提携後に asp: {name, program, siteId, materialId, url, impressionUrl?} を入れる。impressionUrl は A8.net の 1x1 計測画像（0.gif）。",
   "slots": {
     "category-programming-ai": {
       "label": "プログラミング・AI",
@@ -84,7 +84,14 @@
     "course-agaroot-takken-nyumon-full": {
       "label": "アガルート 【2027年合格目標】宅建 入門カリキュラム（フル）",
       "official": "https://www.agaroot.jp/takken/cr01/",
-      "asp": null
+      "asp": {
+        "name": "A8.net",
+        "program": "アガルートアカデミー（s00000019260001）",
+        "siteId": "004",
+        "materialId": "017",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4AXJK9+8NDSH6+44M0+61Z82",
+        "impressionUrl": "https://www17.a8.net/0.gif?a8mat=4AXJK9+8NDSH6+44M0+61Z82"
+      }
     },
     "course-ucan-takken": {
       "label": "ユーキャン 宅地建物取引士（宅建士）講座",
@@ -109,7 +116,14 @@
     "course-agaroot-sharoshi-nyumon-full": {
       "label": "アガルート 社労士 入門カリキュラム（フル）",
       "official": "https://www.agaroot.jp/sharo/cr01-2/",
-      "asp": null
+      "asp": {
+        "name": "A8.net",
+        "program": "アガルートアカデミー（s00000019260001）",
+        "siteId": "004",
+        "materialId": "010",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4AXJK9+8NDSH6+44M0+60H7M",
+        "impressionUrl": "https://www14.a8.net/0.gif?a8mat=4AXJK9+8NDSH6+44M0+60H7M"
+      }
     },
     "course-ucan-sharoshi": {
       "label": "ユーキャン 社会保険労務士（社労士）資格取得講座",
@@ -119,7 +133,14 @@
     "course-agaroot-gyosei-nyumon-full": {
       "label": "アガルート 【2027年合格目標】行政書士 入門カリキュラム（フル）",
       "official": "https://www.agaroot.jp/gyosei/cr01/",
-      "asp": null
+      "asp": {
+        "name": "A8.net",
+        "program": "アガルートアカデミー（s00000019260001）",
+        "siteId": "004",
+        "materialId": "009",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4AXJK9+8NDSH6+44M0+609HU",
+        "impressionUrl": "https://www13.a8.net/0.gif?a8mat=4AXJK9+8NDSH6+44M0+609HU"
+      }
     },
     "course-ucan-gyosei": {
       "label": "ユーキャン 行政書士資格取得通信講座",

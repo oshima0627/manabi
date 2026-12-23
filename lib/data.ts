@@ -76,15 +76,35 @@ export function amazonBookQuery(category: string): string {
   return (books.queries as Record<string, string>)[category] ?? "資格 テキスト";
 }
 
+export interface AspLink {
+  name: string;
+  program?: string;
+  siteId?: string;
+  materialId?: string;
+  url: string;
+  /** ASP の 1x1 計測画像（A8.net の 0.gif など） */
+  impressionUrl?: string;
+}
+
+export interface AffiliateSlot {
+  label: string;
+  official: string | null;
+  asp: null | string | AspLink;
+}
+
 export interface ResolvedLink {
   href: string;
   isAd: boolean;
+  impressionUrl?: string;
 }
 
 export function resolveSlot(slot: string): ResolvedLink | null {
-  const s = (links.slots as Record<string, { official: string | null; asp: null | string | { url: string } }>)[slot];
+  const s = (links.slots as Record<string, AffiliateSlot>)[slot];
   if (!s) return null;
-  if (s.asp) return { href: typeof s.asp === "string" ? s.asp : s.asp.url, isAd: true };
+  if (s.asp) {
+    if (typeof s.asp === "string") return { href: s.asp, isAd: true };
+    return { href: s.asp.url, isAd: true, ...(s.asp.impressionUrl ? { impressionUrl: s.asp.impressionUrl } : {}) };
+  }
   if (s.official) return { href: s.official, isAd: false };
   return null;
 }

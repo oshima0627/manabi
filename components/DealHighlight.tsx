@@ -45,6 +45,10 @@ export default function DealHighlight({
         {cta}
         {link.isAd ? "（PR）" : ""}
       </a>
+      {link.isAd && link.impressionUrl && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={link.impressionUrl} width={1} height={1} alt="" aria-hidden="true" className="h-px w-px border-0" />
+      )}
     </aside>
   );
 }

@@ -5,7 +5,7 @@ import CourseExplorer from "@/components/CourseExplorer";
 import DealHighlight from "@/components/DealHighlight";
 import AmazonBooks from "@/components/AmazonBooks";
 import JsonLd from "@/components/JsonLd";
-import { baseBenefit, baseSelfPay, categories, categoryOf, coursesOfCategory, site, typeName } from "@/lib/data";
+import { baseBenefit, baseSelfPay, categories, categoryOf, coursesOfCategory, resolveSlot, site, typeName } from "@/lib/data";
 import { explorerItems } from "@/lib/explorer";
 import { bestInCategory, highlightFor } from "@/lib/highlight";
 import { yen } from "@/lib/benefit";
@@ -60,6 +60,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
               <p className="text-xs text-slate-500 break-anywhere">{c.provider}</p>
               <Link href={"/courses/" + c.slug + "/"} className="font-bold text-teal-800 underline break-anywhere">{c.courseName}</Link>
               <p className="mt-1 text-xs text-slate-600">{typeName(c.benefitType)}／{c.duration}</p>
+              {courseAdLink(c.slug, "mobile")}
               <dl className="mt-2 grid grid-cols-3 gap-2 text-center text-xs">
                 <div className="rounded-lg bg-slate-50 p-2"><dt className="text-slate-500">税込定価</dt><dd className="font-bold">{yen(c.priceYenTaxIncl)}</dd></div>
                 <div className="rounded-lg bg-amber-50 p-2"><dt className="text-amber-800">給付見込</dt><dd className="font-bold text-amber-700">{yen(baseBenefit(c))}</dd></div>
@@ -80,7 +81,10 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
               {list.map((c) => (
                 <tr key={c.slug} className="border-b border-slate-200">
                   <td className="p-2">{c.provider}</td>
-                  <td className="p-2"><Link href={"/courses/" + c.slug + "/"} className="text-teal-800 underline">{c.courseName}</Link></td>
+                  <td className="p-2">
+                    <Link href={"/courses/" + c.slug + "/"} className="text-teal-800 underline">{c.courseName}</Link>
+                    {courseAdLink(c.slug, "desktop", false)}
+                  </td>
                   <td className="p-2">{typeName(c.benefitType)}</td>
                   <td className="p-2 text-right">{yen(c.priceYenTaxIncl)}</td>
                   <td className="p-2 text-right">{yen(baseBenefit(c))}</td>
@@ -115,7 +119,37 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         </section>
       )}
 
+      {/* ASP計測画像は、スマホ用・PC用の2つの一覧で二重に読み込まないよう、ページ末尾で1回だけ出す */}
+      {list.map((c) => {
+        const l = resolveSlot("course-" + c.slug);
+        return l?.isAd && l.impressionUrl ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img key={c.slug} src={l.impressionUrl} width={1} height={1} alt="" aria-hidden="true" className="h-px w-px border-0" />
+        ) : null;
+      })}
+
       <AmazonBooks category={slug} categoryName={cat.name} />
     </>
+  );
+}
+
+/**
+ * カテゴリ一覧の講座別ASPリンク。その講座の course スロットに ASP リンクがあるときだけ、PR表記付きで出す。
+ * スマホ用カードとPC用表の両方に出るため、表示側（viewport）ごとに出し分ける。
+ */
+function courseAdLink(slug: string, viewport: "mobile" | "desktop", block = true) {
+  const l = resolveSlot("course-" + slug);
+  if (!l?.isAd) return null;
+  return (
+    <a
+      href={l.href}
+      target="_blank"
+      rel="nofollow sponsored noopener noreferrer"
+      data-affiliate-viewport={viewport}
+      className={(block ? "mt-3 flex w-full" : "mt-1 inline-flex") + " min-h-11 items-center justify-center gap-1.5 rounded-xl border-2 border-teal-700 bg-white px-3 py-2 text-sm font-bold text-teal-800"}
+    >
+      <span className="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] font-bold text-white">PR</span>
+      公式ページを見る（PR）
+    </a>
   );
 }
