@@ -53,7 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
             <p className="text-xs">{site.prBanner}</p>
             {site.affiliateEnabled && <p className="text-xs">{site.amazonDisclosure}</p>}
-            <p className="text-xs">© {site.name}（運営：{site.operator.organization}）</p>
+            <p className="text-center text-xs">© 2026 {site.name}</p>
           </div>
         </footer>
       </body>
