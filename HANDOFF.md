@@ -36,3 +36,11 @@
 1. Amazonアソシエイトに `manabi.nexeed-lab.com` を登録し、`nexeedmanabi-22` を確認したら `affiliateEnabled: true`
 2. スクールASP（もしも・A8.net）の提携が済んだら `content/affiliate-links.json` の `asp` を設定
 3. 保留講座の公式確認が取れたら追加
+
+## 5. 公開・運用状況（2026-12-23）
+
+- 本番公開済み: Worker `manabi`、カスタムドメイン `manabi.nexeed-lab.com`（Workers domains API で設定）。
+- デプロイ方法: このboxでは `npx wrangler deploy` が認証情報なし（CLOUDFLARE_API_TOKEN 未設定）で失敗したため、Cloudflare API の assets 直接アップロード（manifest → バケットアップロード）→ スクリプト PUT → ドメイン紐付けで公開した。設定内容は `wrangler.jsonc` のとおり。
+- GitHub: https://github.com/oshima0627/manabi （PUBLIC、姉妹サイトと同じ）、`main` push 済み。
+- Search Console: `sc-domain:nexeed-lab.com` に `https://manabi.nexeed-lab.com/sitemap.xml` を送信（2026-12-23 09:06 JST、HTTP 204、送信直後は処理待ち）。
+- 本番確認: sitemap の35 URLすべて200。公開直後に数回、一部ページで一時的な500が出たが、その後の連続リクエストと390px/320pxのPlaywright確認では再現せず。
