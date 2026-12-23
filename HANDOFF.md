@@ -15,7 +15,7 @@
 | 配信 | `wrangler.jsonc`（Workers Static Assets、Worker名 `manabi`、`custom_domain: true`） |
 | 講座データ | 検証済み20講座（`data/courses.json`、確認日 2026-12-23） |
 | ページ | トップ（シミュレーター・検索絞り込み・カテゴリ導線・制度比較）、`/simulator/`、カテゴリ10、講座20、`/guide/`、`/about/`、`/privacy/` |
-| Amazon | `affiliateEnabled: false`、`associateTag: "nexeedmanabi-22"`（タグなし検索URL） |
+| Amazon | `affiliateEnabled: true`、`associateTag: "nexeedmanabi-22"`（2026-12-23 有効化、§6 参照） |
 | ASP | `content/affiliate-links.json` の `asp` はすべて `null`（公式URLへ遷移） |
 
 ## 2. 検証
@@ -44,3 +44,9 @@
 - GitHub: https://github.com/oshima0627/manabi （PUBLIC、姉妹サイトと同じ）、`main` push 済み。
 - Search Console: `sc-domain:nexeed-lab.com` に `https://manabi.nexeed-lab.com/sitemap.xml` を送信（2026-12-23 09:06 JST、HTTP 204、送信直後は処理待ち）。
 - 本番確認: sitemap の35 URLすべて200。公開直後に数回、一部ページで一時的な500が出たが、その後の連続リクエストと390px/320pxのPlaywright確認では再現せず。
+
+## 6. Amazonアソシエイト有効化（2026-12-23）
+
+- Amazonアソシエイト（ストアID `sunpou-22`）に `https://manabi.nexeed-lab.com/` を追加し、専用トラッキングID `nexeedmanabi-22` を作成済み。
+- `content/site.json` の `affiliateEnabled` を `true` に変更。講座・カテゴリページの Amazon 書籍検索リンクに `tag=nexeedmanabi-22` が付き、フッター・プライバシーポリシー・Amazon枠にアソシエイト表記を表示する。
+- ASP（もしも・A8.net）は引き続き `content/affiliate-links.json` の `asp` が `null`（公式URLへ遷移）。

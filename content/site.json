@@ -35,7 +35,7 @@
   "prBanner": "当サイトは、スクール公式サイト等へのリンクを掲載しています。ASP提携後は広告リンク（PR）を含む場合があります。",
   "amazonDisclosure": "Amazonのアソシエイトとして、マナビワリは適格販売により収入を得ています。",
   "associateTag": "nexeedmanabi-22",
-  "affiliateEnabled": false,
+  "affiliateEnabled": true,
 
   "operator": { "name": "大島 直孝", "organization": "Nexeed Lab", "email": "info@nexeed-lab.com", "website": "https://nexeed-lab.com/" },
   "defaultOgImage": "/img/og/site.png",
