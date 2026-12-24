@@ -14,7 +14,14 @@
     "category-takken": {
       "label": "宅建",
       "official": "https://www.foresight.jp/takken/curriculum/kyufu/",
-      "asp": null
+      "asp": {
+        "name": "A8.net",
+        "program": "フォーサイト（s00000012552001）",
+        "siteId": "004",
+        "materialId": "255",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BIXKL+9N3SRU+2OUO+7GZN6",
+        "impressionUrl": "https://www14.a8.net/0.gif?a8mat=4BIXKL+9N3SRU+2OUO+7GZN6"
+      }
     },
     "category-boki": {
       "label": "簿記",
@@ -24,7 +31,14 @@
     "category-fp": {
       "label": "FP",
       "official": "https://www.foresight.jp/fp/curriculum/kyufu/",
-      "asp": null
+      "asp": {
+        "name": "A8.net",
+        "program": "フォーサイト（s00000012552001）",
+        "siteId": "004",
+        "materialId": "256",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BIXKL+9N3SRU+2OUO+7H7CY",
+        "impressionUrl": "https://www17.a8.net/0.gif?a8mat=4BIXKL+9N3SRU+2OUO+7H7CY"
+      }
     },
     "category-sharoshi": {
       "label": "社労士",
@@ -79,7 +93,14 @@
     "course-foresight-takken-value1": {
       "label": "フォーサイト 宅建士 バリューセット1",
       "official": "https://www.foresight.jp/takken/price/value1/",
-      "asp": null
+      "asp": {
+        "name": "A8.net",
+        "program": "フォーサイト（s00000012552001）",
+        "siteId": "004",
+        "materialId": "255",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BIXKL+9N3SRU+2OUO+7GZN6",
+        "impressionUrl": "https://www14.a8.net/0.gif?a8mat=4BIXKL+9N3SRU+2OUO+7GZN6"
+      }
     },
     "course-agaroot-takken-nyumon-full": {
       "label": "アガルート 【2027年合格目標】宅建 入門カリキュラム（フル）",
@@ -106,7 +127,14 @@
     "course-foresight-fp-value1": {
       "label": "フォーサイト FP バリューセット1",
       "official": "https://www.foresight.jp/fp/price/value1/",
-      "asp": null
+      "asp": {
+        "name": "A8.net",
+        "program": "フォーサイト（s00000012552001）",
+        "siteId": "004",
+        "materialId": "256",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BIXKL+9N3SRU+2OUO+7H7CY",
+        "impressionUrl": "https://www17.a8.net/0.gif?a8mat=4BIXKL+9N3SRU+2OUO+7H7CY"
+      }
     },
     "course-ucan-fp": {
       "label": "ユーキャン ファイナンシャルプランナー（FP）資格取得講座",

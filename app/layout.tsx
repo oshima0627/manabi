@@ -35,6 +35,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </nav>
           </div>
         </header>
+        {/* 広告を含む旨をファーストビューで分かるように全ページ上部へ表示（ステマ規制・A8.net のPR表記方針） */}
+        <p className="border-b border-slate-100 bg-slate-50 px-4 py-1 text-right text-[11px] leading-tight text-slate-500" data-ad-disclosure>
+          <span className="mx-auto block w-full max-w-5xl">PR・広告を含みます</span>
+        </p>
         <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6">{children}</main>
         <footer className="mt-8 border-t border-slate-200 bg-white">
           <div className="mx-auto w-full max-w-5xl space-y-3 px-4 py-6 text-sm text-slate-600">

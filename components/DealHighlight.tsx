@@ -12,6 +12,7 @@ export default function DealHighlight({
   highlightValue,
   body,
   cta,
+  renderImpression = true,
 }: {
   slot: string;
   badge?: string;
@@ -20,6 +21,8 @@ export default function DealHighlight({
   highlightValue: string;
   body: string;
   cta: string;
+  /** カテゴリページでは計測画像をページ末尾で重複なく1回だけ出すため false にする */
+  renderImpression?: boolean;
 }) {
   const link = resolveSlot(slot);
   if (!link) return null;
@@ -45,7 +48,7 @@ export default function DealHighlight({
         {cta}
         {link.isAd ? "（PR）" : ""}
       </a>
-      {link.isAd && link.impressionUrl && (
+      {renderImpression && link.isAd && link.impressionUrl && (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={link.impressionUrl} width={1} height={1} alt="" aria-hidden="true" className="h-px w-px border-0" />
       )}

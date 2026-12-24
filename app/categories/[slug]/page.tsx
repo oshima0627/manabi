@@ -35,6 +35,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   if (list.length === 0) notFound();
   const best = bestInCategory(slug);
   const h = best ? highlightFor(best) : null;
+  const impressionUrls = [
+    ...new Set(
+      [...(best && h ? [resolveSlot("category-" + slug)] : []), ...list.map((c) => resolveSlot("course-" + c.slug))]
+        .filter((l) => l?.isAd && l.impressionUrl)
+        .map((l) => l!.impressionUrl as string),
+    ),
+  ];
   return (
     <>
       <JsonLd
@@ -98,7 +105,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
       </section>
 
       {best && h && (
-        <DealHighlight slot={"category-" + slug} heading={cat.name + "で実質負担がいちばん小さい講座"} highlightLabel={h.label} highlightValue={h.value} badge={h.badge} body="給付の対象になるか、受講開始日が指定期間内かは、申込前に公式情報とハローワークで確認してください。" cta={best.provider + "の公式情報を見る"} />
+        <DealHighlight slot={"category-" + slug} heading={cat.name + "で実質負担がいちばん小さい講座"} highlightLabel={h.label} highlightValue={h.value} badge={h.badge} body="給付の対象になるか、受講開始日が指定期間内かは、申込前に公式情報とハローワークで確認してください。" cta={best.provider + "の公式情報を見る"} renderImpression={false} />
       )}
 
       {list.length > 1 && (
@@ -119,14 +126,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         </section>
       )}
 
-      {/* ASP計測画像は、スマホ用・PC用の2つの一覧で二重に読み込まないよう、ページ末尾で1回だけ出す */}
-      {list.map((c) => {
-        const l = resolveSlot("course-" + c.slug);
-        return l?.isAd && l.impressionUrl ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img key={c.slug} src={l.impressionUrl} width={1} height={1} alt="" aria-hidden="true" className="h-px w-px border-0" />
-        ) : null;
-      })}
+      {/* ASP計測画像は、お得ハイライト枠・スマホ用カード・PC用表で同じ素材が複数回出ても、ページ末尾で素材ごとに1回だけ出す */}
+      {impressionUrls.map((u) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img key={u} src={u} width={1} height={1} alt="" aria-hidden="true" className="h-px w-px border-0" />
+      ))}
 
       <AmazonBooks category={slug} categoryName={cat.name} />
     </>
